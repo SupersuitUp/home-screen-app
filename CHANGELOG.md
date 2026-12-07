@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+- The root export gains a `default` condition beside `import`, so a CommonJS `require` (a template's scripts run
+  through tsx without `"type": "module"`) resolves the package instead of failing with
+  ERR_PACKAGE_PATH_NOT_EXPORTED (us-template#21).
+
 ## 0.2.0 (2026-11-12)
 
 - One page as its own Home Screen icon: `shortcutOf` (a page on this site, never /api, a fragment or a

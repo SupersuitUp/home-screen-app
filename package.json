@@ -6,7 +6,8 @@
   "exports": {
     ".": {
       "types": "./src/index.d.ts",
-      "import": "./src/index.mjs"
+      "import": "./src/index.mjs",
+      "default": "./src/index.mjs"
     },
     "./package.json": "./package.json"
   },
